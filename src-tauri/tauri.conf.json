@@ -1,0 +1,35 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "plazma-burst-3-in-tauri",
+  "version": "0.1.0",
+  "identifier": "PB3Tauri",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "url": "https://www.plazmaburst.net/",
+        "backgroundThrottling": "disabled",
+        "title": "Plazma Burst 3",
+        "devtools": true,
+        "maximized": true,
+        "width": 1920,
+        "height": 1000,
+        "minWidth": 800,
+        "minHeight": 450
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/icon.ico"
+    ]
+  }
+}
